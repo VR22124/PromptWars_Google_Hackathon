@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/api"
+    },
+    {
+      "path": "./apps/web"
+    },
+    {
+      "path": "./packages/db"
+    },
+    {
+      "path": "./packages/api-client-react"
+    },
+    {
+      "path": "./packages/api-zod"
+    },
+    {
+      "path": "./packages/integrations-gemini-ai"
+    }
+  ]
+}
